@@ -1,0 +1,22 @@
+#include <stdio.h>
+
+void print_numbers(int numbers[])
+{
+    int size = sizeof(numbers) / sizeof(numbers[0]);
+
+    printf("Numbers in array:\n");
+
+    for (int i = 0; i < size; i++)
+    {
+        printf("%d\n", numbers[i]);
+    }
+}
+
+int main(void)
+{
+    int numbers[] = {10, 20, 30, 40, 50};
+
+    print_numbers(numbers);
+
+    return 0;
+}
